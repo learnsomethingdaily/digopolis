@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "digopolis": {
+      "type": "http",
+      "url": "https://digopolis.com/mcp"
+    }
+  }
+}
