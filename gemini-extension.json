@@ -1,0 +1,10 @@
+{
+  "name": "digopolis",
+  "version": "1.0.0",
+  "description": "Real museum artifacts: search archaeology finds, artifact of the week and a calm dig game.",
+  "mcpServers": {
+    "digopolis": {
+      "httpUrl": "https://digopolis.com/mcp"
+    }
+  }
+}
